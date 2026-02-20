@@ -1,4 +1,4 @@
-# <img src="https://api.iconify.design/lucide:check-circle.svg?color=%238A2BE2" width="32" height="32" align="center" /> Checklist Application
+# <img src="https://api.iconify.design/lucide/check-circle.svg?color=%238A2BE2" width="32" height="32" align="center" /> Checklist Application
 
 > **An interactive, browser-based task checklist application.**
 > Structured around modern ES Module patterns, precision-built for scalability and rapid deployment.
@@ -13,7 +13,7 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide:list.svg?color=%238A2BE2" width="20" height="20" align="center" /> Table of Contents
+## <img src="https://api.iconify.design/lucide/list.svg?color=%238A2BE2" width="20" height="20" align="center" /> Table of Contents
 
 - [Overview](#overview)
 - [Features](#-features)
@@ -34,7 +34,7 @@ The core app (`learn-practice-js/`) is deployed and includes a multi-page admin 
 
 ---
 
-## <img src="https://api.iconify.design/lucide:sparkles.svg?color=%238A2BE2" width="20" height="20" align="center" /> Features
+## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%238A2BE2" width="20" height="20" align="center" /> Features
 
 | Feature                     | Description                                                                       |
 | --------------------------- | --------------------------------------------------------------------------------- |
@@ -49,7 +49,7 @@ The core app (`learn-practice-js/`) is deployed and includes a multi-page admin 
 
 ---
 
-## <img src="https://api.iconify.design/lucide:cpu.svg?color=%238A2BE2" width="20" height="20" align="center" /> Tech Stack
+## <img src="https://api.iconify.design/lucide/cpu.svg?color=%238A2BE2" width="20" height="20" align="center" /> Tech Stack
 
 | Layer               | Technology                                    |
 | ------------------- | --------------------------------------------- |
@@ -63,7 +63,7 @@ The core app (`learn-practice-js/`) is deployed and includes a multi-page admin 
 
 ---
 
-## <img src="https://api.iconify.design/lucide:git-pull-request.svg?color=%238A2BE2" width="20" height="20" align="center" /> Architecture
+## <img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%238A2BE2" width="20" height="20" align="center" /> Architecture
 
 ```
 learn-practice-js/
@@ -90,7 +90,7 @@ learn-practice-js/
 
 ---
 
-## <img src="https://api.iconify.design/lucide:folder-tree.svg?color=%238A2BE2" width="20" height="20" align="center" /> Project Structure
+## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%238A2BE2" width="20" height="20" align="center" /> Project Structure
 
 ```
 checklist-application/
@@ -121,7 +121,7 @@ checklist-application/
 
 ---
 
-## <img src="https://api.iconify.design/lucide:rocket.svg?color=%238A2BE2" width="20" height="20" align="center" /> Getting Started
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%238A2BE2" width="20" height="20" align="center" /> Getting Started
 
 ```bash
 # Clone the repository
